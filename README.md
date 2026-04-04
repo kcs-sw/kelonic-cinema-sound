@@ -1,2 +1,2 @@
-# kelonic-cinema-sound
-Repository for public releases of Kelonik Cinema Sound
+# KCS Studio
+Repository for public releases of KCS Studio
